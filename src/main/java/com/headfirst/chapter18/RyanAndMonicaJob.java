@@ -11,16 +11,15 @@ public class RyanAndMonicaJob implements Runnable {
         this.amountToSpend = amountToSpend;
     }
 
-
     @Override
     public void run() {
         goShopping(amountToSpend);
     }
 
-    private void goShopping(int amount) {
+    private void goShopping(int amount) { // This mean lock this RyanAndMonicaJob instance
         if (account.getBalance() >= amount) {
             System.out.println(name + " is about to spend");
-            account.spend(amount);
+            account.spend(name, amount);
             System.out.println(name + " finishes spending");
         } else {
             System.out.println("Sorry, not enough for " + name);
