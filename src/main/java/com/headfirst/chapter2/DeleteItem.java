@@ -33,15 +33,14 @@ public class DeleteItem {
                 new Fruit("(20) pomegranate"),
                 new Fruit("(21) lemon")));
 
-/*
         for (int i = fruits.size() - 1; i >= 0; i--) {
             if ("(2) apple".equals(fruits.get(i).getName())) {
                 fruits.remove(i);
             }
         }
-*/
+        System.out.println("abc");
 
-        fruits.removeIf(fruit -> "(2) apple".equals(fruit.getName()));
+        // fruits.removeIf(fruit -> "(2) apple".equals(fruit.getName()));
         fruits.forEach(fruit -> System.out.println(fruit.toString()));
 
     }
